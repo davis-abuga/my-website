@@ -17,7 +17,6 @@
             color: #f8fafc;
             line-height: 1.6;
         }
-        /* Navigation Bar */
         nav {
             display: flex;
             justify-content: space-between;
@@ -29,9 +28,7 @@
             backdrop-filter: blur(10px);
             z-index: 100;
         }
-        nav h2 {
-            color: #38bdf8;
-        }
+        nav h2 { color: #38bdf8; }
         nav a {
             color: #f8fafc;
             text-decoration: none;
@@ -39,30 +36,24 @@
             font-weight: 500;
             transition: 0.2s;
         }
-        nav a:hover {
-            color: #38bdf8;
-        }
-        /* Hero Section */
+        nav a:hover { color: #38bdf8; }
+
+        /* Hero */
         .hero {
             text-align: center;
             padding: 70px 20px;
         }
         .avatar {
-            width: 120px;
-            height: 120px;
+            width: 130px;
+            height: 130px;
             border-radius: 50%;
             border: 3px solid #38bdf8;
             margin-bottom: 20px;
             object-fit: cover;
-            box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
         }
-        .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 10px;
-        }
-        .hero h1 span {
-            color: #38bdf8;
-        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero h1 span { color: #38bdf8; }
         .hero p {
             font-size: 1.2rem;
             color: #94a3b8;
@@ -80,28 +71,24 @@
             transition: 0.3s;
             border: none;
             cursor: pointer;
+            font-size: 1rem;
         }
         .btn:hover {
             background: #7dd3fc;
             transform: translateY(-2px);
         }
-        /* Sections */
-        section {
-            padding: 60px 10%;
-        }
+
+        section { padding: 60px 10%; }
         section h2 {
             font-size: 2rem;
             margin-bottom: 20px;
             border-left: 4px solid #38bdf8;
             padding-left: 12px;
         }
-        /* Skills with progress bars */
-        .skills-container {
-            max-width: 600px;
-        }
-        .skill {
-            margin-bottom: 20px;
-        }
+
+        /* Skills */
+        .skills-container { max-width: 600px; }
+        .skill { margin-bottom: 20px; }
         .skill-name {
             display: flex;
             justify-content: space-between;
@@ -119,7 +106,8 @@
             background: linear-gradient(90deg, #38bdf8, #818cf8);
             border-radius: 10px;
         }
-        /* Projects Cards */
+
+        /* Projects */
         .projects {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -137,17 +125,42 @@
             transform: translateY(-5px);
             box-shadow: 0 8px 20px rgba(0,0,0,0.3);
         }
-        .card h3 {
-            color: #38bdf8;
-            margin-bottom: 10px;
+        .card h3 { color: #38bdf8; margin-bottom: 10px; }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 500px;
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #334155;
         }
-        /* Footer */
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #334155;
+            background: #0f172a;
+            color: #f8fafc;
+            font-size: 1rem;
+        }
+        .contact-form textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #38bdf8;
+        }
+
         footer {
             text-align: center;
             padding: 40px 20px;
             color: #64748b;
             border-top: 1px solid #1e293b;
-            position: relative;
         }
         #topBtn {
             position: fixed;
@@ -179,14 +192,14 @@
 
     <!-- Hero -->
     <div class="hero">
-        <!-- Cool free avatar from GitHub -->
-        <img src="https://avatars.githubusercontent.com/u/9919?v=4" alt="Avatar" class="avatar">
+        <!-- 👇 REPLACE THIS URL WITH YOUR OWN PHOTO LINK -->
+        <img src="https://avatars.githubusercontent.com/u/9919?v=4" alt="Davis Profile Photo" class="avatar">
         <h1>Hello, I'm <span>Davis</span> 👋</h1>
         <p>Welcome to my portfolio. I am learning how to build websites and software using code.</p>
         <a href="#projects" class="btn">See My Work</a>
     </div>
 
-    <!-- About Section -->
+    <!-- About -->
     <section id="about">
         <h2>About Me</h2>
         <p>I am a beginner developer building my skills in web development. I enjoy creating clean designs and learning new technologies.</p>
@@ -212,7 +225,7 @@
         </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Projects -->
     <section id="projects">
         <h2>My Projects</h2>
         <div class="projects">
@@ -231,12 +244,17 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact Form -->
     <section id="contact">
         <h2>Contact Me</h2>
-        <p>Want to get in touch? Send me an email:</p>
+        <p>Fill out the form below or email me directly at <strong>abugadavis0@gmail.com</strong></p>
         <br>
-        <a href="mailto:abugadavis0@gmail.com" class="btn">Email Me</a>
+        <form class="contact-form" action="mailto:abugadavis0@gmail.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
     </section>
 
     <footer>
